@@ -1,0 +1,41 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAzMwAAAAAAMzLywwAAAAA3Lu8zAAAAMzcvbzMAMDMu7zdzMwAvN27y93LzADc3d2728vMDNvd3bvby7wM293du9u7vMvb3d2929u8y7Dd3b3b27zLANvdvb3bvMsA2927vb27DACwu7u7zbsMAAAA293MywAAAACwy7wLAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAkIkIiIiQiQkJCJEIiQiIkIiIiIiQiQiIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage0"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAADAzAAAAAAAwNzND/APAAD83c39v/0A8P3ezf3e/QDf3d7N/f7/AN/d3c393/0A3/3d3P2+/QDf/d3d7v7/AO/d3e3uv/0A7+7u7/6+/QDwvfvv7v77APDdzfDu7v4AAM8MAP///wAAAAAAAPD/AAAAAAAA8O4AAAAAAADw/w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage1"
+    },
+    "anim1": {
+        "namespace": "myAnimations",
+        "id": "anim1",
+        "mimeType": "application/mkcd-animation",
+        "data": "YzgwMDEwMDAxMDAwMDEwMDAwMDBmZmZmMGYwMDAwMDAwMGYwZWVlZWZlMDAwMDAwMDBkZmRkZWRlZTBmMDAwMGMwZmRkZGRmZWVmZjAwMDBjMGZkZGRkZmVlZGQwZjAwZGNlZWRkZGRlZWRiMGMwMGRjZGRjZGRkZWVkYjBjMDBjY2NjZGNlZGVlY2YwMDAwZjBkZGRkZWVmZTBmMDAwMDAwZmZmZmVmZWVmZTAwMDAwMDAwZmZlZWVlZWUwZmZmMDBmMGVlZWZmZWVlMGZmZTAwZWZmZWVlZWZlZTBmZmVmMGRiZGZmYmJiZWZmZmZlZjBkZGRmZmRkZGViZmZmZjAwZmZmZmZmZmZmZmZmMGY=",
+        "displayName": "myAnim"
+    },
+    "song1": {
+        "data": "00f0000408020200001c00010a006400f40164000004000000000000000000000000000500000436000000040002292c08000c0002292c10001400012c18001c00012c2000240002292c28002c0002292c3000340002292c38003c0002292c01001c000f05001202c102c201000405002800000064002800030000060000040c0004000800012708000c000125",
+        "mimeType": "application/mkcd-song",
+        "displayName": "Battle music",
+        "namespace": "mySongs."
+    },
+    "song2": {
+        "data": "00780004080200",
+        "mimeType": "application/mkcd-song",
+        "displayName": "mySong",
+        "namespace": "mySongs."
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
